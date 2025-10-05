@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Progress Bar</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 50px;
+            background: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .progress-container {
+            width: 400px;
+            height: 20px;
+            background: #1a1a1a;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            padding: 0 4px;
+        }
+
+        .progress-completed {
+            height: 16px;
+            background: #4caf50;
+            border-radius: 8px;
+            transition: width 0.3s ease;
+        }
+
+        .progress-gap {
+            width: 8px;
+            height: 16px;
+            background: #1a1a1a;
+        }
+
+        .progress-remaining {
+            flex: 1;
+            height: 16px;
+            background: #2d4a2d;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-container">
+        <div class="progress-completed" style="width: 25%;"></div>
+        <div class="progress-gap"></div>
+        <div class="progress-remaining"></div>
+    </div>
+</body>
+</html>
